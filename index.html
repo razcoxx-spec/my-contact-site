@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Rahul</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background: #fafcff;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    .container {
+      background: #fff;
+      border-radius: 16px;
+      max-width: 400px;
+      margin: 40px auto;
+      box-shadow: 0 2px 24px rgba(29,34,77,.10);
+      padding: 24px 16px 34px;
+    }
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid #ededed;
+    }
+    h1 {
+      font-size: 2em;
+      color: #333;
+      margin-bottom: 10px;
+    }
+    .buttons {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+    }
+    .contact-btn {
+      display: flex;
+      align-items: center;
+      border-radius: 27px;
+      padding: 10px 26px;
+      font-size: 1.1em;
+      border: none;
+      font-weight: 600;
+      color: #fff;
+      cursor: pointer;
+      min-width: 160px;
+      transition: background 0.2s;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(44,62,80,.08);
+    }
+    .contact-btn img {
+      width: 28px;
+      margin-right: 12px;
+    }
+    .insta { background: #e1306c; }
+    .insta:hover { background: #da265e; }
+    .fb { background: #1877f2; }
+    .fb:hover { background: #145de0; }
+    .snap { background: #fffc00; color: #222; border: 2px solid #222;}
+    .snap img { filter: drop-shadow(0 0 0.5px #222); }
+    .snap:hover { background: #f7e800; }
+
+    @media (max-width: 500px) {
+      .container { max-width: 96vw; }
+      .profile-img { width: 120px; height: 120px; }
+      .contact-btn { min-width: 120px; font-size: 1em; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="1456.jpeg" alt="Rahul's Photo" class="profile-img">
+    <h1>Rahul</h1>
+    <div class="buttons">
+      <a class="contact-btn insta" href="https://www.instagram.com/rahulisinsane?igsh=a2lxaTBhOGVtdmM4" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"> Instagram (@rahulisinsane)
+      </a>
+      <a class="contact-btn fb" href="https://www.facebook.com/share/1WKWj1xnNX/" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook"> Facebook
+      </a>
+      <a class="contact-btn snap" href="https://www.snapchat.com/add/razcoxx" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/en/6/6b/Snapchat_Logo.svg" alt="Snapchat"> Snapchat (@razcoxx)
+      </a>
+    </div>
+  </div>
+</body>
+</html>
